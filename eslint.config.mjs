@@ -1,12 +1,16 @@
 // @ts-check
 import { jsdoc } from "eslint-plugin-jsdoc"
-import { includeIgnoreFile } from "eslint/config"
+import { includeIgnoreFile, globalIgnores } from "eslint/config"
 import { fileURLToPath } from "node:url"
 
 const gitignorePath = fileURLToPath(new URL(".gitignore", import.meta.url))
 
 export default [
 	includeIgnoreFile(gitignorePath, "Imported .gitignore patterns"),
+	globalIgnores([
+		// "Parsing error: Unexpected token )" for valid JavaScript. Checked on ESLint 10.10.0.
+		"class/level/changeRecord/NullChangeRecord.mjs",
+	]),
 	jsdoc({
 		processor: {
 			preprocess: (text, fileName) => {
