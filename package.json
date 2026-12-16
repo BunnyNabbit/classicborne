@@ -6,6 +6,7 @@
   "scripts": {
     "test": "cd tests && pnpm test",
     "build-docs": "typedoc",
+    "lint": "eslint",
     "type-check": "tsc --noEmit"
   },
   "keywords": [
