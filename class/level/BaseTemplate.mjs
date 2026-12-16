@@ -1,8 +1,14 @@
 // @ts-check
 import { Buffer } from "node:buffer"
 /** @import {Vector3} from "../../types/arrayLikes.mjs" */
+/** @import {BaseLevel} from "../level/BaseLevel.mjs" */
 
-/** @todo Yet to be documented. */
+/**I'm a base class for {@link BaseLevel} templates.
+ *
+ * @todo How does a Level use me?
+ *
+ * @todo Provide a sample subclass.
+ */
 export class BaseTemplate {
 	/**Create a new template with an icon and default bounds.
 	 *
@@ -26,7 +32,6 @@ export class BaseTemplate {
 	 *
 	 * @abstract
 	 * @returns {Buffer}
-	 * @ts-ignore
 	 */
 	generate(bounds = this.defaultBounds) {
 		throw new Error("Template generate method not implemented.")
