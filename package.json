@@ -6,6 +6,7 @@
   "scripts": {
     "test": "cd tests && pnpm test",
     "build-docs": "typedoc",
+    "lint": "eslint",
     "type-check": "tsc --noEmit"
   },
   "keywords": [
@@ -29,6 +30,8 @@
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^22.19.2",
+    "eslint": "^10.10.0",
+    "eslint-plugin-jsdoc": "^64.3.6",
     "@types/qs": "^6.15.1",
     "prettier": "^3.7.4",
     "prettier-plugin-drone-class": "^0.1.0",

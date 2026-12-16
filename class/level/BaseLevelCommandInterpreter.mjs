@@ -35,7 +35,7 @@ export class BaseLevelCommandInterpreter extends TypedEmitter {
 	 *
 	 * @param {string} command
 	 * @param {BasePlayer | null} player
-	 * @param {number[]} [actionBytes=[]] Default is `[]`
+	 * @param {number[]} [actionBytes=[]] - The parameter bytes for the command. Default is `[]`
 	 */
 	interpretCommand(command = "cuboid 1", player = null, actionBytes = []) {
 		// i.e: cuboid 1
