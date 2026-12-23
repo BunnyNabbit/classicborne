@@ -70,6 +70,7 @@ export class DroneTransmitter extends EventEmitter {
 	 *
 	 * @param {Drone} drone - The drone to add.
 	 * @returns {number} The net ID assigned to the drone.
+	 * @throws {Error} If the total amount of listening drones exceed 127.
 	 */
 	addDrone(drone) {
 		for (let i = 0; i < 127; i++) {
@@ -89,7 +90,7 @@ export class DroneTransmitter extends EventEmitter {
 				return i
 			}
 		}
-		throw "Unable to generate drone ID"
+		throw new Error("Unable to generate drone ID")
 	}
 	/**Removes a {@link Drone} from transmitting. destroys entity model, listen events and frees up its net ID.
 	 *
