@@ -64,6 +64,7 @@ export class BaseLevelCommandInterpreter extends TypedEmitter {
 	 * @param {number} providedData.block
 	 * @param {Vector3} providedData.position
 	 * @param {BasePlayer | null} player
+	 * @throws {Error} If command has a type that this function cannot handle.
 	 */
 	inferCurrentCommand(providedData = null, player = null) {
 		const currentType = this.currentCommand.layout[this.currentCommandLayoutIndex]

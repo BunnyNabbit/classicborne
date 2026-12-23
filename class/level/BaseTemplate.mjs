@@ -14,6 +14,7 @@ export class BaseTemplate {
 	 *
 	 * @param {string} iconName - The name of the template.
 	 * @param {Vector3} defaultBounds - The default bounds for the template as [x, y, z].
+	 * @throws {Error} If {@link iconName} is missing or otherwise falsy.
 	 */
 	constructor(iconName, defaultBounds = [64, 64, 64]) {
 		if (!iconName) throw new Error("iconName not provided.")
